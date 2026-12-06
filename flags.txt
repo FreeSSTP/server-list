@@ -116,3 +116,4 @@ KW.png
 MP.png
 LU.png
 YE.png
+KG.png
